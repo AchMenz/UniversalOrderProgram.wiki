@@ -1,6 +1,6 @@
 Welcome to the UniversalOrderProgram wiki!
 
-wunderschönes Einstigstutorial 
+wunderschönes Einstiegstutorial 
 
 https://de.wikibooks.org/wiki/Qt_für_C%2B%2B_Anfänger:_Das_Grundgerüst
 
