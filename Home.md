@@ -6,6 +6,9 @@ https://de.wikibooks.org/wiki/Qt_für_C%2B%2B_Anfänger:_Das_Grundgerüst
 
 
 C++ Code mit ui Interface compilieren.
+- cd src/
+
 - qmake -project
 - qmake
 - make
+- ./src
